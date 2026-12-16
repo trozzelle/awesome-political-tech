@@ -100,6 +100,7 @@ This is a (growing) curated collection of high-quality platforms, tools and reso
 #### Research
 
 - [OppIntell](https://oppintell.com) - Nonpartisan opposition research software. Organizes public records (FEC and state filings, votes, court records, disclosures, statements) on 24,000+ U.S. candidates into profiles where every claim links to its source. Public profiles are free to browse.
+- [Bill100](https://www.bill100.com) - Search U.S. federal bills and read plain-English summaries grounded in the bill text, with links back to Congress.gov and GovTrack. Also offers a hosted MCP server for AI agents.
 
 ### Email
 
